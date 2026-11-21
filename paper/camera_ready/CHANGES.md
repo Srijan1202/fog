@@ -59,3 +59,7 @@ The changes below were found by a sentence-level comparison of the two PDFs.
 - Sec. III-E: the leftover fragments "shows the same thing per sequence." and "Each point is one sequence and the bar is the median of the ordering."
 - Fig. 2 caption (R1.7): "The preregistered OLS slope and its cluster-bootstrap CI summarise a step at the 80.8 °C knee."
 - Fig. 6 caption (R1.7): "Not the preregistered statistic; pooled tails are dominated by a few early-session sequences."
+
+## Highlighted copy
+
+`ICEAMST-309_changes_highlighted.pdf` / `.docx` (20 Nov 2026) is the revised paper with the changes marked by highlighting. It was made from version 8. Its text matches the camera-ready version except for two small details: the first author's email and the comma in "So, if a reordering…" (Sec. I-B).
