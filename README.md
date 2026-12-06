@@ -1,4 +1,5 @@
 # TDAS Hardware Pilot — Execution Kit
+paper on ieee
 
 > **Pilot status: CLOSED on 2026-10-18. Pre-registered verdict: LIKELY KILL.** G1–G4 passed and G5 failed:
 > ordering changes the thermal trajectory, but not tail latency, mean latency or throughput. The negative
